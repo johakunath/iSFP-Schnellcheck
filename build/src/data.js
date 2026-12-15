@@ -1,5 +1,5 @@
 // ============================================================================
-// iSFP-Schnellcheck — Datenmodell & Logik (v3.1)
+// Sanierungsfahrplan Kompakt — Datenmodell & Logik (v3.1)
 // - iSFP-Klassifizierung auf Primärenergie-Basis
 // - Realistische Förderquoten (Konjunktur-Booster entfernt)
 // - BEG = Programm, BAFA/KfW = durchführende Stellen

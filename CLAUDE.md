@@ -1,4 +1,6 @@
-# iSFP-Schnellcheck · CLAUDE.md
+# Sanierungsfahrplan Kompakt · CLAUDE.md
+
+App name shown to users: **Sanierungsfahrplan Kompakt**. The repository stays `iSFP-Schnellcheck` so the GitHub Pages URL does not change; keep "iSFP" in UI text only where it means the official BAFA concept.
 
 ## What this is
 

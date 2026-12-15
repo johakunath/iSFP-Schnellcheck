@@ -36,9 +36,9 @@ const ISFPPrintReport = ({ ist, k, heizkostenIst, aktivePakete, aktiveMassnahmen
       <div style={{ padding: "18px 22px 16px", marginBottom: "16mm", pageBreakInside: "avoid", display: "flex", flexDirection: "column" }}>
 
         {/* Header */}
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 6 }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, marginBottom: 6 }}>
           <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#6B6259", fontFamily: "'Geist Mono', monospace" }}>01</div>
-          <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#B5623E", fontFamily: "'Geist Mono', monospace" }}>iSFP-SCHNELLCHECK · DEMONSTRATOR</div>
+          <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#B5623E", fontFamily: "'Geist Mono', monospace", textAlign: "right" }}>SANIERUNGSFAHRPLAN KOMPAKT · DEMONSTRATOR</div>
         </div>
         <div style={{ height: 2, background: "#1E1A15", marginBottom: 11 }} />
 
@@ -255,9 +255,9 @@ const ISFPPrintReport = ({ ist, k, heizkostenIst, aktivePakete, aktiveMassnahmen
           <div key={paket.id} style={{ marginBottom: "12mm", pageBreakInside: "avoid", display: "flex", flexDirection: "column" }}>
 
             {/* Seitenkopf */}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "14px 22px 5px" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, padding: "14px 22px 5px" }}>
               <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#6B6259", fontFamily: "'Geist Mono', monospace" }}>{String(i + 2).padStart(2, "0")}</div>
-              <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#B5623E", fontFamily: "'Geist Mono', monospace" }}>iSFP-SCHNELLCHECK · DETAIL</div>
+              <div style={{ fontSize: 11, letterSpacing: "0.22em", color: "#B5623E", fontFamily: "'Geist Mono', monospace", textAlign: "right" }}>SANIERUNGSFAHRPLAN KOMPAKT · DETAIL</div>
             </div>
             <div style={{ height: 3, background: farbe.bg }} />
 

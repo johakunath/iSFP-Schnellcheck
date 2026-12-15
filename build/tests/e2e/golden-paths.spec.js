@@ -24,7 +24,7 @@ test("app loads without ErrorBoundary", async ({ page }) => {
   await loadApp(page);
   await expect(page.locator("#root")).not.toBeEmpty();
   // Use the exact main heading (font-serif div), not any substring match
-  await expect(page.locator(".font-serif").filter({ hasText: /^iSFP-Schnellcheck$/ })).toBeVisible();
+  await expect(page.locator(".font-serif").filter({ hasText: /^Sanierungsfahrplan Kompakt$/ })).toBeVisible();
 });
 
 test("efhNachkrieg preset: IST EEK badge shows G", async ({ page }) => {
