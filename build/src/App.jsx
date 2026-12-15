@@ -443,7 +443,7 @@ export default function App() {
               <div style={{ color: "var(--acc)" }}><HouseIcon size={26} /></div>
               <div>
                 <div className="font-serif" style={{ fontSize: 18, fontWeight: 500, color: "var(--txt)", lineHeight: 1.1 }}>
-                  iSFP-Schnellcheck
+                  Sanierungsfahrplan Kompakt
                 </div>
               </div>
             </div>
@@ -561,7 +561,7 @@ export default function App() {
                     <SelectInput label="iSFP (BAFA-gefördert)" value={foerderKontext.isfp ? "ja" : "nein"}
                       onChange={v => updateFoerderKontext("isfp", v === "ja")}
                       options={[{ value: "ja", label: "ja" }, { value: "nein", label: "nein" }]}
-                      tooltip="Ein geförderter iSFP hebt die Höchstgrenze für Hülle/Optimierung auf 60.000 € und gibt +5 % auf förderfähige Kosten über 30.000 €. Dieser Schnellcheck ist kein solcher iSFP." />
+                      tooltip="Ein geförderter iSFP hebt die Höchstgrenze für Hülle/Optimierung auf 60.000 € und gibt +5 % auf förderfähige Kosten über 30.000 €. Diese App ist kein solcher iSFP." />
                     <SelectInput label="Antragszeitraum" value={String(foerderKontext.antragszeitraum)}
                       onChange={v => updateFoerderKontext("antragszeitraum", Number(v))}
                       options={ANTRAGSZEITRAEUME.map(z => ({ value: String(z.index), label: z.label }))}

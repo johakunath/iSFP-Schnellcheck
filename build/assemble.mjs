@@ -12,7 +12,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>iSFP-Schnellcheck — Demonstrator EFH</title>
+<title>Sanierungsfahrplan Kompakt — Demonstrator EFH</title>
 <meta name="description" content="Demonstrator für einen individuellen Sanierungsfahrplan auf Basis des BEG 2026 und TABULA-Methodik.">
 <style>
 ${tailwind}

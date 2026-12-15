@@ -1,4 +1,4 @@
-# iSFP-Schnellcheck · AGENTS.md
+# Sanierungsfahrplan Kompakt · AGENTS.md
 
 Quick-start for AI coding agents. Read CLAUDE.md for full domain context.
 
